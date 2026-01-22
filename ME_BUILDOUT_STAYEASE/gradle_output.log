@@ -1,0 +1,57 @@
+Starting a Gradle Daemon, 7 stopped Daemons could not be reused, use --status for details
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :resolveMainClassName UP-TO-DATE
+
+> Task :bootRun
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.3)
+
+2025-11-30T00:41:47.698+05:30  INFO 30182 --- [stayease] [  restartedMain] c.takehome.stayease.StayeaseApplication  : Starting StayeaseApplication using Java 17.0.7 with PID 30182 (/tmp/gradle_builds/stayease/stayease/classes/java/main started by crio-user in /home/crio-user/workspace/bishtjkaran-ME_BUILDOUT_STAYEASE)
+2025-11-30T00:41:47.703+05:30  INFO 30182 --- [stayease] [  restartedMain] c.takehome.stayease.StayeaseApplication  : No active profile set, falling back to 1 default profile: "default"
+2025-11-30T00:41:47.833+05:30  INFO 30182 --- [stayease] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-11-30T00:41:47.839+05:30  INFO 30182 --- [stayease] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-11-30T00:41:48.901+05:30  INFO 30182 --- [stayease] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-30T00:41:49.014+05:30  INFO 30182 --- [stayease] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 104 ms. Found 3 JPA repository interfaces.
+2025-11-30T00:41:49.957+05:30  INFO 30182 --- [stayease] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-11-30T00:41:49.975+05:30  INFO 30182 --- [stayease] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-30T00:41:49.976+05:30  INFO 30182 --- [stayease] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+2025-11-30T00:41:50.035+05:30  INFO 30182 --- [stayease] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-30T00:41:50.037+05:30  INFO 30182 --- [stayease] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2194 ms
+2025-11-30T00:41:50.268+05:30  INFO 30182 --- [stayease] [  restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-30T00:41:50.323+05:30  INFO 30182 --- [stayease] [  restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2025-11-30T00:41:50.358+05:30  INFO 30182 --- [stayease] [  restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-30T00:41:50.691+05:30  INFO 30182 --- [stayease] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-30T00:41:50.739+05:30  INFO 30182 --- [stayease] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-30T00:41:51.121+05:30  INFO 30182 --- [stayease] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1a9fdeb1
+2025-11-30T00:41:51.123+05:30  INFO 30182 --- [stayease] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-30T00:41:51.185+05:30  WARN 30182 --- [stayease] [  restartedMain] org.hibernate.dialect.Dialect            : HHH000511: The 5.7.42 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-11-30T00:41:52.446+05:30  INFO 30182 --- [stayease] [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-30T00:41:52.527+05:30  INFO 30182 --- [stayease] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-30T00:41:53.139+05:30  WARN 30182 --- [stayease] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-30T00:41:54.028+05:30  INFO 30182 --- [stayease] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-30T00:41:54.087+05:30  INFO 30182 --- [stayease] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-11-30T00:41:54.104+05:30  INFO 30182 --- [stayease] [  restartedMain] c.takehome.stayease.StayeaseApplication  : Started StayeaseApplication in 6.931 seconds (process running for 7.523)
+2025-11-30T00:41:55.045+05:30  INFO 30182 --- [stayease] [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-30T00:41:55.045+05:30  INFO 30182 --- [stayease] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-30T00:41:55.047+05:30  INFO 30182 --- [stayease] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-11-30T00:41:55.933+05:30  WARN 30182 --- [stayease] [nio-8081-exec-6] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.takehome.stayease.dto.AuthResponse> com.takehome.stayease.controller.AuthController.register(com.takehome.stayease.dto.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [weak]; codes [Size.registerRequest.password,Size.password,Size.java.lang.String,Size]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],2147483647,8]; default message [size must be between 8 and 2147483647]] ]
+2025-11-30T00:41:55.944+05:30  WARN 30182 --- [stayease] [nio-8081-exec-7] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.takehome.stayease.dto.AuthResponse> com.takehome.stayease.controller.AuthController.register(com.takehome.stayease.dto.RegisterRequest): [Field error in object 'registerRequest' on field 'email': rejected value [invalid-email]; codes [Email.registerRequest.email,Email.email,Email.java.lang.String,Email]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.email,email]; arguments []; default message [email],[Ljakarta.validation.constraints.Pattern$Flag;@1046dabd,.*]; default message [must be a well-formed email address]] ]
+2025-11-30T00:41:56.244+05:30  WARN 30182 --- [stayease] [io-8081-exec-10] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.takehome.stayease.exception.ResourceNotFoundException: Invalid credentials]
+2025-11-30T00:41:56.327+05:30  INFO 30182 --- [stayease] [nio-8081-exec-3] c.t.stayease.service.HotelService        : Hotel 'Test Hotel 53706000-83ef-4cc5-9005-ee402130c449' created by admin.cfbd482f-8cac-462e-b340-142bec86fbf2@test.com
+2025-11-30T00:41:56.357+05:30  WARN 30182 --- [stayease] [nio-8081-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.takehome.stayease.exception.UnauthorizedException: Only admins can create hotels]
+2025-11-30T00:41:56.695+05:30  INFO 30182 --- [stayease] [nio-8081-exec-9] c.t.stayease.service.HotelService        : Hotel with id 40 deleted by admin.cfbd482f-8cac-462e-b340-142bec86fbf2@test.com
+2025-11-30T00:41:56.724+05:30  WARN 30182 --- [stayease] [io-8081-exec-10] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.takehome.stayease.exception.UnauthorizedException: Only admins can delete hotels]
+2025-11-30T00:41:56.736+05:30  INFO 30182 --- [stayease] [nio-8081-exec-4] c.t.stayease.service.HotelService        : Hotel 'Limited Rooms Hotel 1764443514.96892' created by admin.cfbd482f-8cac-462e-b340-142bec86fbf2@test.com
+2025-11-30T00:41:56.778+05:30  INFO 30182 --- [stayease] [nio-8081-exec-6] c.t.stayease.service.BookingService      : Booking created: id=18 by user=customer.094cdb5c-d55c-4c8b-9e8c-49bd046dcfe6@test.com
+2025-11-30T00:41:56.808+05:30  WARN 30182 --- [stayease] [nio-8081-exec-7] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.takehome.stayease.exception.ResourceNotFoundException: No rooms available]
+2025-11-30T00:41:56.853+05:30  INFO 30182 --- [stayease] [nio-8081-exec-9] c.t.stayease.service.BookingService      : Booking cancelled: id=18
+2025-11-30T00:41:56.881+05:30  WARN 30182 --- [stayease] [io-8081-exec-10] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.takehome.stayease.exception.UnauthorizedException: Only managers can cancel bookings]
